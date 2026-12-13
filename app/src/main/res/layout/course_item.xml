@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:foreground="?attr/selectableItemBackground" app:cardCornerRadius="12dp" app:strokeColor="@color/outline" app:cardElevation="0dp" app:strokeWidth="1dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="14dp">
+<TextView android:id="@+id/gradeTile" android:background="@drawable/grade_tile_background" android:layout_width="46dp" android:layout_height="46dp" android:gravity="center" android:textSize="20sp" android:fontFamily="sans-serif-medium"/>
+<LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="14dp" android:layout_height="wrap_content" android:orientation="vertical">
+<TextView android:id="@+id/courseName" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="17sp" android:fontFamily="sans-serif-medium" android:textColor="@color/page_text"/>
+<TextView android:id="@+id/courseMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:textSize="13sp"/>
+<TextView android:id="@+id/courseResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp"/>
+</LinearLayout>
+<androidx.appcompat.widget.AppCompatImageButton android:id="@+id/enterGrade" android:layout_width="48dp" android:layout_height="48dp" android:background="?attr/selectableItemBackgroundBorderless" app:srcCompat="@drawable/edit_grade" app:tint="?attr/colorPrimary" android:contentDescription="@string/enter_grade"/>
+</LinearLayout></com.google.android.material.card.MaterialCardView>

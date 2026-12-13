@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/courseToolbar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            app:title="@string/nav_courses"
+            app:titleTextColor="@color/page_text"
+            app:contentInsetStart="0dp"
+            app:contentInsetEnd="0dp"
+            app:menu="@menu/courses" />
+        <EditText
+            android:id="@+id/courseSearch"
+            android:importantForAutofill="no"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:maxLines="1"
+            android:minHeight="48dp"
+            android:hint="@string/course_search"
+            android:background="@drawable/course_search_background"
+            android:paddingStart="16dp"
+            android:paddingEnd="12dp"
+            android:textSize="15sp" />
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/courseFilters"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:singleLine="true"
+                app:singleSelection="true"
+                app:selectionRequired="true">
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/filterAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    android:text="@string/filter_all" />
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/filterPassed"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    android:text="@string/filter_passed" />
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/filterFailed"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    android:text="@string/filter_failed" />
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/filterUngraded"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    android:text="@string/filter_ungraded" />
+            </com.google.android.material.chip.ChipGroup>
+        </HorizontalScrollView>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.google.android.material.button.MaterialButton
+                style="@style/StudyMate.PrimaryButton"
+                android:id="@+id/addCourse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/add_course" />
+            <com.google.android.material.button.MaterialButton
+                style="@style/StudyMate.OutlinedButton"
+                android:id="@+id/selectSemester"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/all_semesters" />
+        </LinearLayout>
+        <TextView
+            style="@style/StudyMate.Row"
+            android:id="@+id/courseCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp" />
+        <Button
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:id="@+id/clearCourseSearch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/clear_search"
+            android:textAllCaps="false"
+            android:visibility="gone" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/courseList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </LinearLayout>
+</ScrollView>

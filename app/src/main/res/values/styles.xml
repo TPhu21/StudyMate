@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<resources>
+    <style name="Theme.StudyMate" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/page_background</item>
+        <item name="android:textColorPrimary">@color/page_text</item>
+        <item name="colorPrimary">#4263EB</item>
+        <item name="colorSecondary">#4263EB</item>
+    </style>
+    <style name="Theme.StudyMate.Green">
+        <item name="colorPrimary">#28765C</item>
+        <item name="colorSecondary">#28765C</item>
+    </style>
+    <style name="Theme.StudyMate.Lavender">
+        <item name="colorPrimary">#7454B5</item>
+        <item name="colorSecondary">#7454B5</item>
+    </style>
+    <style name="Theme.StudyMate.Orange">
+        <item name="colorPrimary">#A54818</item>
+        <item name="colorSecondary">#A54818</item>
+    </style>
+</resources>

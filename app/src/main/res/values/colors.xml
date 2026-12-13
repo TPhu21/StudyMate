@@ -1,0 +1,15 @@
+<?xml version="1.0" ?>
+<resources>
+    <color name="page_background">#F5F6FA</color>
+    <color name="page_text">#1E293B</color>
+<color name="outline">#DFE5ED</color>
+<color name="search_fill">#E9EDF4</color>
+    <color name="grade_ungraded_text">#45536A</color>
+    <color name="grade_ungraded_fill">#E8ECF2</color>
+    <color name="grade_failed_text">#973F38</color>
+    <color name="grade_failed_fill">#FBE6E3</color>
+    <color name="grade_low_text">#89531D</color>
+    <color name="grade_low_fill">#FFF0DA</color>
+    <color name="grade_passed_text">#256443</color>
+    <color name="grade_passed_fill">#DEF1E7</color>
+</resources>

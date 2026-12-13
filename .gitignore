@@ -1,0 +1,12 @@
+.gradle/
+build/
+**/build/
+.idea/
+local.properties
+.work/
+/StudyMate_Source.zip
+/tools/iphone-dns/
+*.apk
+*.aab
+*.jks
+*.keystore

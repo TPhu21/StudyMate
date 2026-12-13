@@ -1,0 +1,7 @@
+<?xml version="1.0" ?>
+<resources>
+    <color name="page_background">#151922</color>
+    <color name="page_text">#E2E8F0</color>
+<color name="outline">#3B4454</color>
+<color name="search_fill">#293242</color>
+</resources>

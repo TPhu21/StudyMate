@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+        <EditText
+            android:id="@+id/deadlineName"
+            android:importantForAutofill="no"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapSentences"
+            android:maxLines="1"
+            android:minHeight="48dp"
+            android:hint="Nhập deadline cần làm" />
+        <Button
+            android:id="@+id/deadlineDay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/deadline_day" />
+        <Button
+            android:id="@+id/deadlineTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/deadline_time" />
+        <TextView
+            style="@style/StudyMate.Row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/deadline_reminder"
+            android:textSize="14sp"
+            android:labelFor="@+id/deadlineReminder" />
+        <Spinner
+            android:id="@+id/deadlineReminder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:entries="@array/deadline_reminders" />
+    </LinearLayout>
+</ScrollView>

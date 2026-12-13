@@ -1,0 +1,90 @@
+<?xml version="1.0" ?>
+<resources>
+    <string name="nav_home">Tổng quan</string>
+    <string name="nav_courses">Học phần</string>
+    <string name="nav_deadline">Deadline</string>
+    <string name="import_excel">Nhập Excel</string>
+    <string name="nav_goal">Mục tiêu</string>
+    <string name="nav_profile">Cá nhân</string>
+    <string name="dark_mode">Chế độ tối</string>
+    <string name="course_meta">%1$s · %2$d TC</string>
+    <string name="course_term">%1$s · %2$s</string>
+<string name="course_name">Tên học phần</string>
+<string name="course_credits">Số tín chỉ</string>
+<string name="course_advanced">Mã học phần và tùy chọn GPA</string>
+<string name="course_code_optional">Mã học phần (tùy chọn)</string>
+<string name="count_gpa">Tính vào GPA</string>
+<string name="cumulative_gpa">GPA tích lũy</string>
+<string name="gpa_value">%1$s / 4</string>
+<string name="enter_grade">Nhập điểm</string>
+<string xmlns:tools="http://schemas.android.com/tools" tools:ignore="TypographyDashes" name="entry_term">Học kỳ (ví dụ 2025-1)</string>
+<string name="entry_score">Điểm chữ hoặc điểm hệ 10</string>
+<string name="entry_status">Trạng thái</string>
+<string name="clear_search">Xóa bộ lọc và tìm kiếm</string>
+<string name="attempt_label">%1$s · Lần %2$d</string>
+    <string name="course_search">Tìm tên hoặc mã học phần</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_passed">Đã đạt</string>
+    <string name="filter_failed">Chưa đạt</string>
+    <string name="filter_ungraded">Chưa có điểm</string>
+    <string name="add_course">Thêm học phần</string>
+    <string name="all_semesters">Mọi học kỳ</string>
+    <string name="app_heading">StudyMate</string>
+    <string name="avatar_description">Ảnh đại diện</string>
+    <string name="home_deadlines">Deadline học tập</string>
+    <string name="view_deadlines">Xem tất cả deadline</string>
+    <string name="home_start">Bắt đầu theo dõi học tập</string>
+    <string name="first_course">Thêm học phần đầu tiên</string>
+    <string name="credit_progress">Tiến độ tín chỉ</string>
+    <string name="semester_gpa">GPA theo học kỳ</string>
+    <string name="next_steps">Việc nên làm</string>
+    <string name="select_avatar">Chọn ảnh đại diện</string>
+    <string name="edit_profile">Chỉnh sửa hồ sơ</string>
+    <string name="policy_reference">Quy chế tham chiếu</string>
+    <string name="appearance_heading">Giao diện</string>
+    <string name="excel_heading">Dữ liệu Excel</string>
+    <string name="excel_contents">Tệp gồm học phần, lịch sử điểm và kế hoạch. Hồ sơ và mục tiêu lưu trên thiết bị.</string>
+    <string name="download_template">Tải mẫu Excel</string>
+    <string name="export_excel">Xuất Excel</string>
+    <string name="profile_name">Họ tên</string>
+    <string name="profile_major">Ngành học (tùy chọn)</string>
+    <string name="profile_cohort">Khóa tuyển sinh (tùy chọn)</string>
+    <string name="profile_total">Tổng tín chỉ tốt nghiệp</string>
+    <string name="profile_counted">Tín chỉ GPA nếu khác tổng (tùy chọn)</string>
+    <string name="add_deadline">Thêm deadline</string>
+    <string name="deadline_filter">Lọc deadline</string>
+    <string name="deadline_name">Tên việc học</string>
+    <string name="deadline_day">Chọn ngày đến hạn</string>
+    <string name="deadline_time">Chọn giờ đến hạn</string>
+    <string name="deadline_reminder">Nhắc tôi</string>
+    <string name="simulate_heading">Mô phỏng điểm</string>
+    <string name="select_simulation">Chọn học phần mô phỏng</string>
+    <string name="clear_simulation">Xóa mô phỏng</string>
+    <string name="recommendations_heading">Ưu tiên học kỳ tới</string>
+    <string name="plans_heading">Kế hoạch theo học kỳ</string>
+    <string name="create_plan">Lập kế hoạch</string>
+    <string name="goal_gpa">GPA mong muốn</string>
+    <string name="goal_rank">Xếp loại mong muốn</string>
+    <string name="goal_month">Tháng tốt nghiệp</string>
+    <string name="goal_condition">Điều kiện</string>
+    <string name="goal_limit_description" formatted="false">Giới hạn cá nhân tính theo % tổng tín chỉ tốt nghiệp. Mỗi môn học lại tính một lần. Học cải thiện được loại trừ.</string>
+    <string name="add_goal_limit">Thêm</string>
+    <string name="retake_limit_example">Ví dụ 8</string>
+    <string name="plan_term">Học kỳ dự kiến</string>
+    <string name="plan_grade">Điểm mục tiêu</string>
+    <string name="semester_code">Mã học kỳ YYYY-1 hoặc YYYY-2</string>
+    <string-array name="deadline_filters">
+        <item>@string/filter_all</item>
+        <item>Sắp đến hạn</item>
+        <item>Quá hạn</item>
+        <item>Đã xong</item>
+    </string-array>
+    <string-array name="deadline_reminders">
+        <item>Không</item>
+        <item>Khi đến hạn</item>
+        <item>Trước 1 giờ</item>
+        <item>Trước 1 ngày</item>
+    </string-array>
+    <string name="semester_gpa_value">%1$s     %2$s</string>
+    <string name="deadline_details">%1$s\n%2$s</string>
+</resources>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout
+            android:id="@+id/graduationGoalForm"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp">
+            <TextView
+                style="@style/StudyMate.Row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/goal_gpa"
+                android:textSize="14sp"
+                android:labelFor="@+id/goalGpa" />
+            <EditText
+                android:id="@+id/goalGpa"
+                android:importantForAutofill="no"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal"
+                android:maxLines="1"
+                android:minHeight="48dp" />
+            <TextView
+                style="@style/StudyMate.Row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/goal_rank"
+                android:textSize="14sp"
+                android:labelFor="@+id/goalRank" />
+            <Spinner
+                android:id="@+id/goalRank"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp" />
+            <TextView
+                style="@style/StudyMate.Row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/goal_month"
+                android:textSize="14sp"
+                android:labelFor="@+id/goalMonth" />
+            <Button
+                android:id="@+id/goalMonth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <TextView
+                style="@style/StudyMate.Row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/goal_condition"
+                android:textSize="16sp"
+                android:labelFor="@+id/goalLimit" />
+            <TextView
+                style="@style/StudyMate.Row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/goal_limit_description"
+                android:textSize="13sp" />
+            <Spinner
+                android:id="@+id/goalLimit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp" />
+            <com.google.android.material.button.MaterialButton
+                style="@style/StudyMate.OutlinedButton"
+                android:id="@+id/addGoalLimit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/add_goal_limit" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/graduationMonthForm"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center">
+            <NumberPicker
+                android:id="@+id/monthPicker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <NumberPicker
+                android:id="@+id/yearPicker"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/retakeLimitSection"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <EditText
+                android:id="@+id/retakeLimit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:maxLines="1"
+                android:minHeight="48dp"
+                android:hint="@string/retake_limit_example" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/studyPlanForm"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="22dp"
+            android:paddingEnd="22dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp">
+            <TextView
+                style="@style/StudyMate.Row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/plan_term"
+                android:textSize="14sp"
+                android:labelFor="@+id/planTerm" />
+            <EditText
+                android:id="@+id/planTerm"
+                android:importantForAutofill="no"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:maxLines="1"
+                android:minHeight="48dp" />
+            <TextView
+                style="@style/StudyMate.Row"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/plan_grade"
+                android:textSize="14sp"
+                android:labelFor="@+id/planGrade" />
+            <Spinner
+                android:id="@+id/planGrade"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

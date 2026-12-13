@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/home" android:title="@string/nav_home" android:icon="@drawable/home"/>
+    <item android:id="@+id/courses" android:title="@string/nav_courses" android:icon="@drawable/courses"/>
+    <item android:id="@+id/goal" android:title="@string/nav_goal" android:icon="@drawable/goal"/>
+    <item android:id="@+id/deadline" android:title="@string/nav_deadline" android:icon="@drawable/deadline"/>
+    <item android:id="@+id/profile" android:title="@string/nav_profile" android:icon="@drawable/profile"/>
+
+</menu>
