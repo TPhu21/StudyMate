@@ -71,17 +71,6 @@ Trong ví dụ này, học lại MA01 từ F lên B giúp tích lũy thêm hai t
 
 Khi nhập, StudyMate kiểm tra mã, tín chỉ, loại lần học, thứ tự lịch sử, trạng thái và điểm. Các dòng khớp hoàn toàn được bỏ qua. Xung đột sẽ hủy toàn bộ đợt nhập. Nội dung lỗi chỉ trang, dòng và trường hoặc ô liên quan. Ứng dụng từ chối công thức, macro, workbook sai cấu trúc, trang vượt 10.000 dòng và gói vượt 8 MiB sau giải nén. Tệp xuất chứa danh mục, lịch sử và kế hoạch. Hồ sơ, mục tiêu, ảnh và giao diện lưu riêng trên thiết bị.
 
-## Cấu trúc và phạm vi
 
-Bố cục XML và mã Java được tách theo cách tổ chức của hai bài mẫu. Từ bản 1.7, các hộp thoại của cùng một màn hình được gom chung.
-
-- `app/src/main/res/layout/` chứa bố cục của năm tab (`fragment_home.xml`, `fragment_courses.xml`, `fragment_tasks.xml`, `fragment_goal.xml`, `fragment_profile.xml`). Thẻ GPA nằm ngay trong `fragment_home.xml`. Các biểu mẫu của Học phần và Mục tiêu nằm trong `courses_forms.xml` và `goal_forms.xml`. Mẫu dòng lặp vẫn có tệp riêng để danh sách có thể nạp lại theo dữ liệu.
-- `app/src/main/res/menu/navigation.xml` khai báo thanh điều hướng. `app/src/main/res/menu/courses.xml` khai báo menu **⋮ → Nhập Excel**.
-- `app/src/main/res/values/` và `res/drawable/` chứa chuỗi, kiểu giao diện, màu và biểu tượng.
-- `app/src/main/java/com/example/studymate/` chứa `MainActivity` để điều hướng, `fragment` để gắn dữ liệu và sự kiện vào view, `adapter` để hiển thị danh sách, `entity` để mô tả dữ liệu, `dao` để truy cập SQLite và `utils` để tính GPA, đánh giá mục tiêu và xử lý XLSX.
-
-Khi sửa giao diện, mở tệp XML tương ứng trong Android Studio. Các dòng phụ thuộc dữ liệu được lặp từ mẫu XML, sau đó Java điền nội dung và gắn sự kiện.
-
-Bài 9.1 cung cấp mẫu tạo bảng bằng SQLiteOpenHelper. Bài 9.2 cung cấp cách tổ chức entity, DAO và utils. StudyMate tạo database khi chạy lần đầu. Dữ liệu ví dụ nằm trong tệp demo riêng.
 
 [Xem mô hình dữ liệu, quy chế đã đối chiếu và giới hạn áp dụng](docs/NGHIEP_VU.md).
